@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 48;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -15,22 +15,10 @@
 		069AD9081F83870500166267 /* VponMenuTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069AD9061F83870400166267 /* VponMenuTableViewController.swift */; };
 		069AD90B1F8387C500166267 /* VponSdkInterstitialViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069AD90A1F8387C500166267 /* VponSdkInterstitialViewController.swift */; };
 		069AD90D1F8387D000166267 /* VponSdkBannerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069AD90C1F8387D000166267 /* VponSdkBannerViewController.swift */; };
-		3F907D3F8D94AC55B2519DAD /* Pods_VponSdkSampleSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CC44763625FBE5F080888AE7 /* Pods_VponSdkSampleSwift.framework */; };
+		A80200012F00000100000001 /* VpadnSDKAdKit in Frameworks */ = {isa = PBXBuildFile; productRef = A80200012F00000100000002 /* VpadnSDKAdKit */; };
+		B01486ED9D5777E01B531350 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8779620D27E55E1514B5A416 /* SceneDelegate.swift */; };
 		D037B4262B3A775E00920D91 /* NativeAdView.xib in Resources */ = {isa = PBXBuildFile; fileRef = D0864BAC2B29831E00ACBCE9 /* NativeAdView.xib */; };
 /* End PBXBuildFile section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		D0804DD72A6E1D7200DE2536 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		0647E9591F83431A00B51B9F /* VponSdkSampleSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VponSdkSampleSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -43,9 +31,7 @@
 		069AD9061F83870400166267 /* VponMenuTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VponMenuTableViewController.swift; sourceTree = "<group>"; };
 		069AD90A1F8387C500166267 /* VponSdkInterstitialViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VponSdkInterstitialViewController.swift; sourceTree = "<group>"; };
 		069AD90C1F8387D000166267 /* VponSdkBannerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VponSdkBannerViewController.swift; sourceTree = "<group>"; };
-		134B9BE4F0AC3885622AFB30 /* Pods-VponSdkSampleSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VponSdkSampleSwift.release.xcconfig"; path = "Pods/Target Support Files/Pods-VponSdkSampleSwift/Pods-VponSdkSampleSwift.release.xcconfig"; sourceTree = "<group>"; };
-		5B41417A4A661FF17A351E56 /* Pods-VponSdkSampleSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VponSdkSampleSwift.debug.xcconfig"; path = "Pods/Target Support Files/Pods-VponSdkSampleSwift/Pods-VponSdkSampleSwift.debug.xcconfig"; sourceTree = "<group>"; };
-		CC44763625FBE5F080888AE7 /* Pods_VponSdkSampleSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_VponSdkSampleSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8779620D27E55E1514B5A416 /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		D0864BAC2B29831E00ACBCE9 /* NativeAdView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = NativeAdView.xib; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -54,7 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3F907D3F8D94AC55B2519DAD /* Pods_VponSdkSampleSwift.framework in Frameworks */,
+				A80200012F00000100000001 /* VpadnSDKAdKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,7 +52,6 @@
 			children = (
 				0647E95B1F83431A00B51B9F /* VponSdkSampleSwift */,
 				0647E95A1F83431A00B51B9F /* Products */,
-				7C078D7D7C42E1156341DFCA /* Pods */,
 				8B5506468C045D41ABF29E3D /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -89,6 +74,7 @@
 				0647E9631F83431A00B51B9F /* Assets.xcassets */,
 				0647E9651F83431A00B51B9F /* LaunchScreen.storyboard */,
 				0647E9681F83431A00B51B9F /* Info.plist */,
+				8779620D27E55E1514B5A416 /* SceneDelegate.swift */,
 			);
 			path = VponSdkSampleSwift;
 			sourceTree = "<group>";
@@ -104,19 +90,9 @@
 			path = Sdk;
 			sourceTree = "<group>";
 		};
-		7C078D7D7C42E1156341DFCA /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				5B41417A4A661FF17A351E56 /* Pods-VponSdkSampleSwift.debug.xcconfig */,
-				134B9BE4F0AC3885622AFB30 /* Pods-VponSdkSampleSwift.release.xcconfig */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
 		8B5506468C045D41ABF29E3D /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				CC44763625FBE5F080888AE7 /* Pods_VponSdkSampleSwift.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -128,18 +104,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 0647E96B1F83431A00B51B9F /* Build configuration list for PBXNativeTarget "VponSdkSampleSwift" */;
 			buildPhases = (
-				9D758AAD0A8AAE890D3AED1B /* [CP] Check Pods Manifest.lock */,
 				0647E9551F83431A00B51B9F /* Sources */,
 				0647E9561F83431A00B51B9F /* Frameworks */,
 				0647E9571F83431A00B51B9F /* Resources */,
-				D0804DD72A6E1D7200DE2536 /* Embed Frameworks */,
-				881C807C2F8D9BFE8E8000F1 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = VponSdkSampleSwift;
+			packageProductDependencies = (
+				A80200012F00000100000002 /* VpadnSDKAdKit */,
+			);
 			productName = VponSdkSampleSwift;
 			productReference = 0647E9591F83431A00B51B9F /* VponSdkSampleSwift.app */;
 			productType = "com.apple.product-type.application";
@@ -169,6 +145,9 @@
 				Base,
 			);
 			mainGroup = 0647E9501F83431A00B51B9F;
+			packageReferences = (
+				A80200012F00000100000003 /* XCRemoteSwiftPackageReference "VpadnSDK-iOS-SPM" */,
+			);
 			productRefGroup = 0647E95A1F83431A00B51B9F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -192,45 +171,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		881C807C2F8D9BFE8E8000F1 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-VponSdkSampleSwift/Pods-VponSdkSampleSwift-frameworks.sh",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/VpadnSDK/VpadnSDKAdKit.framework/VpadnSDKAdKit",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/VpadnSDKAdKit.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-VponSdkSampleSwift/Pods-VponSdkSampleSwift-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		9D758AAD0A8AAE890D3AED1B /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-VponSdkSampleSwift-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		0647E9551F83431A00B51B9F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -241,6 +181,7 @@
 				0695763C23EA4D6F00A50668 /* VponSdkNativeViewController.swift in Sources */,
 				069AD90D1F8387D000166267 /* VponSdkBannerViewController.swift in Sources */,
 				069AD90B1F8387C500166267 /* VponSdkInterstitialViewController.swift in Sources */,
+				B01486ED9D5777E01B531350 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -314,7 +255,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -365,7 +306,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -375,7 +316,6 @@
 		};
 		0647E96C1F83431A00B51B9F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5B41417A4A661FF17A351E56 /* Pods-VponSdkSampleSwift.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -386,7 +326,7 @@
 					"$(PROJECT_DIR)/VponSdkSampleSwift",
 				);
 				INFOPLIST_FILE = VponSdkSampleSwift/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				OTHER_LDFLAGS = (
 					"$(inherited)",
@@ -394,14 +334,13 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.vpon.tw.sdkexample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
 		0647E96D1F83431A00B51B9F /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 134B9BE4F0AC3885622AFB30 /* Pods-VponSdkSampleSwift.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -412,7 +351,7 @@
 					"$(PROJECT_DIR)/VponSdkSampleSwift",
 				);
 				INFOPLIST_FILE = VponSdkSampleSwift/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				OTHER_LDFLAGS = (
 					"$(inherited)",
@@ -420,7 +359,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.vpon.tw.sdkexample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -447,6 +386,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A80200012F00000100000003 /* XCRemoteSwiftPackageReference "VpadnSDK-iOS-SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vpon-sdk/VpadnSDK-iOS-SPM";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.8.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A80200012F00000100000002 /* VpadnSDKAdKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A80200012F00000100000003 /* XCRemoteSwiftPackageReference "VpadnSDK-iOS-SPM" */;
+			productName = VpadnSDKAdKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0647E9511F83431A00B51B9F /* Project object */;
 }

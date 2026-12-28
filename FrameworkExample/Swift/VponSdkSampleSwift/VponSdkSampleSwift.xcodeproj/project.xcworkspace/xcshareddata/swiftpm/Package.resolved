@@ -1,0 +1,15 @@
+{
+  "originHash" : "4bb5d481643f9a70920cb6d2cc41cc2ed41cbd27655b8e89d5c282fb25be5470",
+  "pins" : [
+    {
+      "identity" : "vpadnsdk-ios-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vpon-sdk/VpadnSDK-iOS-SPM",
+      "state" : {
+        "revision" : "47c41bf2c68deb9c61763e33360174141a008340",
+        "version" : "5.8.2"
+      }
+    }
+  ],
+  "version" : 3
+}

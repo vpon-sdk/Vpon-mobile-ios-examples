@@ -34,16 +34,11 @@
 
 - (VponAdRequest *) createRequest {
     VponAdRequest *request = [[VponAdRequest alloc] init];
-    [request setUserInfoGender:VponUserGenderMale]; // 性別
-    [request setUserInfoBirthdayWithYear:2000 month:8 day:17]; // 生日
     [request setContentUrl:@"https://www.vpon.com.tw/"]; // 內容
     [request setContentData:@{@"key1": @(1), @"key2": @(YES), @"key3": @"name", @"key4": @(123.31)}]; // 內容鍵值
    
     VponAdRequestConfiguration *config = VponAdRequestConfiguration.shared;
     [config setTestDeviceIdentifiers:@[[ASIdentifierManager sharedManager].advertisingIdentifier.UUIDString]]; // 取得測試廣告
-    [config setTagForUnderAgeOfConsent:VponTagForUnderAgeOfConsentNotForUnderAgeOfConsent]; // 是否專為特定年齡投放
-    [config setTagForChildDirectedTreatment:VponTagForChildDirectedTreatmentNotForChildDirectedTreatment]; // 是否專為兒童投放
-    [config setMaxAdContentRating:VponMaxAdContentRatingGeneral]; // 最高可投放的年齡(分類)限制
   
     return request;
 }
