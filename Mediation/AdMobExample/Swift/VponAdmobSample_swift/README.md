@@ -6,17 +6,13 @@
 
 ## 說明
 
-*   **架構**：
-    *   **Target: `VponAdmobSampleSwift`**：使用 **Swift Package Manager (SPM)** 管理依賴（Adapter 3.0.0）。
-    *   **Target: `VponAdmobSampleSwiftPods`**：使用 **CocoaPods** 管理依賴。
-        *   CocoaPods 只提供到 Adapter **2.2.0**（最後一版）；2.2.1 之後只提供 SPM。這個 Target 保留作為 CocoaPods 2.2.0 的參考，新的整合請使用 SPM（`VponAdmobSampleSwift`）。
+*   **依賴管理**：使用 **Swift Package Manager (SPM)**（Adapter 3.0.0）。本範例不再提供 CocoaPods 版本；CocoaPods 只提供到 Adapter 2.2.0。
 *   **安全配置管理**：使用 `.xcconfig` 檔案隔離測試 ID 與正式 ID。
 
 ## 環境需求
 
-*   **iOS 16.0+**（SPM Target，Adapter 3.0.0）；**iOS 13.0+**（Pods Target，Adapter 2.2.0）
-*   Xcode：本專案以 Xcode 27.2 建置確認
-*   CocoaPods (若需測試 Pods 版本)
+*   **iOS 16.0+**
+*   Xcode：本專案以 Xcode 27.3 建置確認
 
 ## 快速開始
 
@@ -33,18 +29,8 @@
     AD_UNIT_ID_NATIVE = ca-app-pub-xxx/xxx
     ```
 
-### 2. 安裝依賴 (僅 Pods 版本需要)
-若要執行 `VponAdmobSamplePods` Scheme，請先執行：
-```bash
-pod install
-```
-
-### 3. 執行與測試
-在 Xcode 中選擇對應的 **Scheme**：
-*   **`VponAdmobSampleSwift`**：測試 SPM 整合。
-*   **`VponAdmobSamplePods`**：測試 CocoaPods 整合。
-
-App 介面上方的 `Mode: Vpon-xxx` 標籤會顯示當前運行的模式。
+### 2. 執行與測試
+以 Xcode 開啟 `VponAdmobSampleSwift.xcodeproj`，執行 **`VponAdmobSampleSwift`** Scheme。Xcode 會自動解析套件，不需執行 `pod install`。
 
 ## 重要實作筆記
 

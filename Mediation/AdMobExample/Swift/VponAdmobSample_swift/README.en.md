@@ -6,17 +6,13 @@ This project shows how to integrate Vpon ads in Swift with the **Vpon AdMob Medi
 
 ## Overview
 
-*   **Targets**:
-    *   **Target: `VponAdmobSampleSwift`**: dependencies managed with **Swift Package Manager (SPM)** (Adapter 3.0.0).
-    *   **Target: `VponAdmobSampleSwiftPods`**: dependencies managed with **CocoaPods**.
-        *   CocoaPods provides the adapter up to **2.2.0** (the last version); 2.2.1 and later are SPM only. This target is kept as a reference for CocoaPods 2.2.0; use SPM (`VponAdmobSampleSwift`) for new integrations.
+*   **Dependencies**: managed with **Swift Package Manager (SPM)** (Adapter 3.0.0). This sample no longer includes a CocoaPods version; CocoaPods provides the adapter only up to 2.2.0.
 *   **Configuration**: `.xcconfig` files keep test IDs and production IDs apart.
 
 ## Requirements
 
-*   **iOS 16.0+** (SPM target, Adapter 3.0.0); **iOS 13.0+** (Pods target, Adapter 2.2.0)
-*   Xcode: this project has been built with Xcode 27.2
-*   CocoaPods (only for the Pods target)
+*   **iOS 16.0+**
+*   Xcode: this project has been built with Xcode 27.3
 
 ## Getting started
 
@@ -33,18 +29,8 @@ The project uses `xcconfig` files to keep production ad IDs out of the repositor
     AD_UNIT_ID_NATIVE = ca-app-pub-xxx/xxx
     ```
 
-### 2. Install dependencies (Pods target only)
-Before running the `VponAdmobSamplePods` scheme, run:
-```bash
-pod install
-```
-
-### 3. Run
-Choose a **scheme** in Xcode:
-*   **`VponAdmobSampleSwift`**: SPM integration.
-*   **`VponAdmobSamplePods`**: CocoaPods integration.
-
-The `Mode: Vpon-xxx` label at the top of the app shows which mode is running.
+### 2. Run
+Open `VponAdmobSampleSwift.xcodeproj` in Xcode and run the **`VponAdmobSampleSwift`** scheme. Xcode resolves the packages automatically; `pod install` is not needed.
 
 ## Notes
 
